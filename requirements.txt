@@ -7,3 +7,4 @@ langchain-chroma
 fastembed
 pypdf
 python-dotenv
+streamlit
