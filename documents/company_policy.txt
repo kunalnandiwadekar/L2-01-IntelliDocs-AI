@@ -1,0 +1,25 @@
+Company Name: IntelliTech Solutions
+
+Working Hours:
+Employees work from 9:30 AM to 6:30 PM,
+Monday to Friday.
+
+Leave Policy:
+Employees receive 18 paid leaves per year
+and 8 sick leaves.
+
+Probation Period:
+New employees have a probation period of
+3 months.
+
+Remote Work:
+Employees can work remotely twice a week
+with manager approval.
+
+Training:
+New employees receive 30 days of technical
+training.
+
+Notice Period:
+Employees must serve a notice period
+of 60 days.
