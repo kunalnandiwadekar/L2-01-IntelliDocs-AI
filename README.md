@@ -1,5 +1,9 @@
 # IntelliDocs AI — RAG Chatbot
 
+## 🌐 Live Demo
+
+[Launch IntelliDocs AI](https://kunal-intellidocs.streamlit.app/)
+
 **Task ID:** L2-01
 
 ## Overview
